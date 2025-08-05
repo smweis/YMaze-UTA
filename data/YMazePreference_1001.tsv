@@ -1,0 +1,7 @@
+ID	Session	Run	MazeName	Block	TrialType	TrialNumber	Outcome
+1001	1	1	Left_Env	1	Learning	1	Correct	2023-05-12-01-56-38
+1001	1	1	Left_Env	1	Learning	2	Correct	2023-05-12-01-57-45
+1001	1	1	Left_Env	1	Learning	3	Correct	2023-05-12-01-58-18
+1001	1	1	Left_Env	1	Learning	4	Correct	2023-05-12-01-58-52
+1001	1	1	Left_Env	1	Learning	5	Correct	2023-05-12-01-59-25
+1001	1	2	Right_Env	1	Learning	1	Correct	2023-05-12-02-06-08
